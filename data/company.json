@@ -1,0 +1,104 @@
+{
+  "_about": "Fake flooring company: Keystone Floor Works, Sarasota FL. Dates are days relative to the day you load the data: -10 means 10 days ago, 5 means 5 days from now.",
+  "vendors": [
+    {"name": "Coastal Tile Supply", "phone": "(941) 555-0142", "email": "orders@coastaltile.example", "rep": "Dana Ruiz"},
+    {"name": "Gulf Hardwood Distributors", "phone": "(813) 555-0187", "email": "sales@gulfhardwood.example", "rep": "Marcus Lee"},
+    {"name": "Sunstate Flooring Wholesale", "phone": "(727) 555-0119", "email": "orders@sunstatefloor.example", "rep": "Priya Shah"},
+    {"name": "Anchor Setting Materials", "phone": "(941) 555-0163", "email": "sales@anchorsetting.example", "rep": "Tom Becker"}
+  ],
+  "items": [
+    {"name": "LVP Oak Natural 7in", "unit": "box (23.8 sq ft)", "cost": 52.00, "price": 89.00},
+    {"name": "LVP Grey Ash 9in", "unit": "box (21.5 sq ft)", "cost": 58.00, "price": 95.00},
+    {"name": "Porcelain Tile 24x48 Carrara", "unit": "box (15.5 sq ft)", "cost": 64.00, "price": 112.00},
+    {"name": "Porcelain Tile 12x24 Slate Grey", "unit": "box (15.5 sq ft)", "cost": 38.00, "price": 69.00},
+    {"name": "Engineered Hardwood White Oak 7.5in", "unit": "box (23.3 sq ft)", "cost": 120.00, "price": 198.00},
+    {"name": "Thinset Mortar 50lb", "unit": "bag", "cost": 22.00, "price": 38.00},
+    {"name": "Sanded Grout 25lb", "unit": "bag", "cost": 18.00, "price": 32.00},
+    {"name": "Underlayment Roll 100sqft", "unit": "roll", "cost": 35.00, "price": 60.00},
+    {"name": "Tile Leveling Clips 250ct", "unit": "bag", "cost": 28.00, "price": 45.00},
+    {"name": "Transition Strip Oak 94in", "unit": "piece", "cost": 26.00, "price": 48.00}
+  ],
+  "customers": [
+    {"name": "Harbor Point Builders", "type": "builder", "phone": "(941) 555-0110"},
+    {"name": "Mangrove Custom Homes", "type": "builder", "phone": "(941) 555-0175"},
+    {"name": "Linden Interiors", "type": "designer", "phone": "(941) 555-0158"},
+    {"name": "Mark Thompson", "type": "homeowner", "phone": "(941) 555-0193"}
+  ],
+  "jobs": [
+    {"name": "Smith Residence", "customer": "Harbor Point Builders", "address": "412 Palm Ave, Sarasota, FL 34236"},
+    {"name": "Lopez Residence", "customer": "Harbor Point Builders", "address": "88 Bayview Dr, Venice, FL 34285"},
+    {"name": "Chen Residence", "customer": "Mangrove Custom Homes", "address": "17 Heron Ln, Osprey, FL 34229"},
+    {"name": "Patel Residence", "customer": "Mangrove Custom Homes", "address": "2901 Gulf Shore Rd, Nokomis, FL 34275"},
+    {"name": "Rivera Condo", "customer": "Linden Interiors", "address": "1550 Ocean Blvd Unit 402, Longboat Key, FL 34228"},
+    {"name": "Thompson Remodel", "customer": "Mark Thompson", "address": "6 Cedar Ct, Sarasota, FL 34231"}
+  ],
+  "purchase_orders": [
+    {"ref": "PO-1041", "vendor": "Coastal Tile Supply", "job": "Smith Residence", "ordered_day": -20, "expected_day": -8,
+     "lines": [{"item": "Porcelain Tile 24x48 Carrara", "qty": 40}]},
+    {"ref": "PO-1042", "vendor": "Anchor Setting Materials", "job": "Smith Residence", "ordered_day": -20, "expected_day": -9,
+     "lines": [{"item": "Thinset Mortar 50lb", "qty": 12}, {"item": "Sanded Grout 25lb", "qty": 6}]},
+    {"ref": "PO-1043", "vendor": "Coastal Tile Supply", "job": "Smith Residence", "ordered_day": -12, "expected_day": -3,
+     "lines": [{"item": "Tile Leveling Clips 250ct", "qty": 4}]},
+    {"ref": "PO-1044", "vendor": "Sunstate Flooring Wholesale", "job": "Lopez Residence", "ordered_day": -25, "expected_day": -12,
+     "lines": [{"item": "LVP Oak Natural 7in", "qty": 60}, {"item": "Underlayment Roll 100sqft", "qty": 14}]},
+    {"ref": "PO-1045", "vendor": "Gulf Hardwood Distributors", "job": "Chen Residence", "ordered_day": -18, "expected_day": -6,
+     "lines": [{"item": "Engineered Hardwood White Oak 7.5in", "qty": 45}, {"item": "Transition Strip Oak 94in", "qty": 6}]},
+    {"ref": "PO-1046", "vendor": "Coastal Tile Supply", "job": "Patel Residence", "ordered_day": -5, "expected_day": 6,
+     "lines": [{"item": "Porcelain Tile 12x24 Slate Grey", "qty": 30}, {"item": "Thinset Mortar 50lb", "qty": 8}]},
+    {"ref": "PO-1031", "vendor": "Sunstate Flooring Wholesale", "job": "Rivera Condo", "ordered_day": -440, "expected_day": -430,
+     "lines": [{"item": "LVP Grey Ash 9in", "qty": 25}]},
+    {"ref": "PO-1012", "vendor": "Sunstate Flooring Wholesale", "job": "Thompson Remodel", "ordered_day": -1130, "expected_day": -1120,
+     "lines": [{"item": "LVP Oak Natural 7in", "qty": 32}, {"item": "Underlayment Roll 100sqft", "qty": 8}]}
+  ],
+  "invoices": [
+    {"ref": "INV-2201", "job": "Smith Residence", "issued_day": -21, "due_day": -6, "lines": [{"item": "Porcelain Tile 24x48 Carrara", "qty": 20}], "paid": "full"},
+    {"ref": "INV-2214", "job": "Smith Residence", "issued_day": -2, "due_day": 28, "lines": [{"item": "Porcelain Tile 24x48 Carrara", "qty": 20}, {"item": "Thinset Mortar 50lb", "qty": 12}], "paid": "none"},
+    {"ref": "INV-2188", "job": "Lopez Residence", "issued_day": -75, "due_day": -45, "lines": [{"item": "LVP Oak Natural 7in", "qty": 60}, {"item": "Underlayment Roll 100sqft", "qty": 14}], "paid": "none"},
+    {"ref": "INV-2196", "job": "Chen Residence", "issued_day": -40, "due_day": -10, "lines": [{"item": "Engineered Hardwood White Oak 7.5in", "qty": 45}], "paid": "half"},
+    {"ref": "INV-2209", "job": "Patel Residence", "issued_day": -6, "due_day": 9, "lines": [{"item": "Porcelain Tile 12x24 Slate Grey", "qty": 15}], "paid": "full"},
+    {"ref": "INV-2032", "job": "Rivera Condo", "issued_day": -420, "due_day": -390, "lines": [{"item": "LVP Grey Ash 9in", "qty": 25}], "paid": "full"},
+    {"ref": "INV-1890", "job": "Thompson Remodel", "issued_day": -1110, "due_day": -1080, "lines": [{"item": "LVP Oak Natural 7in", "qty": 32}, {"item": "Underlayment Roll 100sqft", "qty": 8}], "paid": "full"}
+  ],
+  "tracking": {
+    "schedule": [
+      {"job": "Smith Residence", "status": "installing", "install_start_day": -2, "install_complete_day": null, "crew": "Crew A"},
+      {"job": "Lopez Residence", "status": "on hold - waiting on material", "install_start_day": null, "install_complete_day": null, "crew": "Crew B"},
+      {"job": "Chen Residence", "status": "installing", "install_start_day": -1, "install_complete_day": null, "crew": "Crew B"},
+      {"job": "Patel Residence", "status": "scheduled", "install_start_day": 10, "install_complete_day": null, "crew": "Crew A"},
+      {"job": "Rivera Condo", "status": "complete", "install_start_day": -428, "install_complete_day": -425, "crew": "Crew A"},
+      {"job": "Thompson Remodel", "status": "complete", "install_start_day": -1118, "install_complete_day": -1115, "crew": "Crew C"}
+    ],
+    "receipts": [
+      {"po": "PO-1041", "item": "Porcelain Tile 24x48 Carrara", "qty": 40, "day": -9, "received_by": "Warehouse - Luis"},
+      {"po": "PO-1042", "item": "Thinset Mortar 50lb", "qty": 12, "day": -10, "received_by": "Warehouse - Luis"},
+      {"po": "PO-1042", "item": "Sanded Grout 25lb", "qty": 6, "day": -10, "received_by": "Warehouse - Luis"},
+      {"po": "PO-1044", "item": "LVP Oak Natural 7in", "qty": 54, "day": -11, "received_by": "Warehouse - Luis"},
+      {"po": "PO-1044", "item": "Underlayment Roll 100sqft", "qty": 14, "day": -11, "received_by": "Warehouse - Luis"},
+      {"po": "PO-1045", "item": "Engineered Hardwood White Oak 7.5in", "qty": 45, "day": -5, "received_by": "Warehouse - Ana"},
+      {"po": "PO-1045", "item": "Transition Strip Oak 94in", "qty": 6, "day": -5, "received_by": "Warehouse - Ana"},
+      {"po": "PO-1031", "item": "LVP Grey Ash 9in", "qty": 25, "day": -431, "received_by": "Warehouse - Luis"},
+      {"po": "PO-1012", "item": "LVP Oak Natural 7in", "qty": 32, "day": -1121, "received_by": "Warehouse - Luis"},
+      {"po": "PO-1012", "item": "Underlayment Roll 100sqft", "qty": 8, "day": -1121, "received_by": "Warehouse - Luis"}
+    ],
+    "deliveries": [
+      {"job": "Smith Residence", "po": "PO-1041", "item": "Porcelain Tile 24x48 Carrara", "qty": 40, "day": -3, "ticket": "DT-5501"},
+      {"job": "Smith Residence", "po": "PO-1042", "item": "Thinset Mortar 50lb", "qty": 12, "day": -3, "ticket": "DT-5501"},
+      {"job": "Smith Residence", "po": "PO-1042", "item": "Sanded Grout 25lb", "qty": 6, "day": -3, "ticket": "DT-5501"},
+      {"job": "Chen Residence", "po": "PO-1045", "item": "Engineered Hardwood White Oak 7.5in", "qty": 40, "day": -2, "ticket": "DT-5503"},
+      {"job": "Chen Residence", "po": "PO-1045", "item": "Transition Strip Oak 94in", "qty": 6, "day": -2, "ticket": "DT-5503"},
+      {"job": "Rivera Condo", "po": "PO-1031", "item": "LVP Grey Ash 9in", "qty": 25, "day": -429, "ticket": "DT-4210"},
+      {"job": "Thompson Remodel", "po": "PO-1012", "item": "LVP Oak Natural 7in", "qty": 32, "day": -1119, "ticket": "DT-3002"},
+      {"job": "Thompson Remodel", "po": "PO-1012", "item": "Underlayment Roll 100sqft", "qty": 8, "day": -1119, "ticket": "DT-3002"}
+    ],
+    "inspections": [
+      {"job": "Smith Residence", "item": "Porcelain Tile 24x48 Carrara", "qty_found": 38, "day": -1, "notes": "Counted 38 boxes on site; delivery ticket DT-5501 shows 40"},
+      {"job": "Smith Residence", "item": "Thinset Mortar 50lb", "qty_found": 12, "day": -1, "notes": "All bags on site"},
+      {"job": "Smith Residence", "item": "Sanded Grout 25lb", "qty_found": 6, "day": -1, "notes": "All bags on site"},
+      {"job": "Chen Residence", "item": "Engineered Hardwood White Oak 7.5in", "qty_found": 40, "day": -1, "notes": "Matches delivery ticket DT-5503"}
+    ],
+    "warranty_claims": [
+      {"job": "Rivera Condo", "opened_day": -20, "issue": "Plank separating near sliding door", "cause": "Water exposure from door threshold", "status": "open"},
+      {"job": "Thompson Remodel", "opened_day": -400, "issue": "Squeak in hallway", "cause": "Subfloor movement", "status": "closed"}
+    ]
+  }
+}
