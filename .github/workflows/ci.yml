@@ -1,0 +1,66 @@
+# To run all tests at once:
+# python -m pytest tests/
+
+# ${{ secrets.variable }} indicates the secret comes from GitHub
+
+name: CI
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:18.2
+        env:
+          POSTGRES_USER: ${{ secrets.DATABASE_USERNAME }}
+          POSTGRES_PASSWORD: ${{ secrets.DATABASE_PASSWORD }}
+          POSTGRES_DB: tracking_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+          DATABASE_HOSTNAME: localhost
+          DATABASE_PORT: 5432
+          DATABASE_PASSWORD: ${{ secrets.DATABASE_PASSWORD }}
+          DATABASE_NAME: tracking_test
+          DATABASE_USERNAME: ${{ secrets.DATABASE_USERNAME }}
+          QB_CLIENT_ID: test
+          CLIENT_SECRET : test
+          REAM_ID: test
+          REFRESH_TOKE: test
+          #REDIS_HOST: ${{ secrets.REDIS_HOST }}
+          #REDIS_PORT: ${{ secrets.REDIS_PORT }}
+          #SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
+          
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with: 
+           python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run migrations
+        run: alembic upgrade head
+
+
+      - name: Run tests
+        run: python -m pytest tests/
+
+      
+              
