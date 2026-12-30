@@ -9,7 +9,7 @@ from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
 from mcp.types import LoggingMessageNotificationParams
 
-URL = "http://localhost:8000/mcp/"
+URL = "http://localhost:8000/mcp"
 
 # Create a callback function - this function is called whenever the server sends a log message
 async def logging_callback(params: LoggingMessageNotificationParams):

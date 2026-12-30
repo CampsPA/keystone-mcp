@@ -30,7 +30,7 @@ security = TransportSecuritySettings(
 mcp = FastMCP(settings.app_name, 
               stateless_http=settings.mcp_stateless,
             json_response= settings.mcp_stateless, 
-            streamable_http_path="/", 
+            streamable_http_path="/mcp", 
             transport_security=security)
 
 

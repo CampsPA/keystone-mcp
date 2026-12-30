@@ -86,6 +86,6 @@ app.include_router(invoices_router, prefix="/invoices")
 logger.info("Invoices router successfully registered")
 
 
-app.mount("/mcp", mcp_app)
+app.mount("/", mcp_app)
 
 
